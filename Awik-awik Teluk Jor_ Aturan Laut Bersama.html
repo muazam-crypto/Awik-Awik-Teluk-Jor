@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Awik-awik Teluk Jor: Aturan Laut Bersama</title>
+<meta name="claude:search" content="Infografis interaktif aturan adat awik-awik Kawasan Teluk Jor (Jerowaru, Lombok Timur, 2013). Klik zona di peta skema teluk atau pilih filter untuk melihat aturan bagan, jaring, keramba, tambak, mangrove, sanksi, dan sidang adat yang meredam konflik ruang laut dan menjaga ekosistem. Mirip peta panduan aturan lokal pengelolaan perikanan berbasis masyarakat.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+:root{--bg:#eaf3f1;--surface:#fff;--ink:#0d2b3a;--mute:#4d6672;--line:#c6dbd8;--teal:#0f7b8a;--green:#2e6b3f;--coral:#c8431f;--sand:#e6c98b;--sea:#bfe0e2;--land:#d9d6b4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1d27;--surface:#12303e;--ink:#e3f1f0;--mute:#9bb9bf;--line:#24495a;--teal:#4fc3d0;--green:#7fc58f;--coral:#ff8a63;--sand:#c9ab68;--sea:#17455a;--land:#2c3d2f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1d27;--surface:#12303e;--ink:#e3f1f0;--mute:#9bb9bf;--line:#24495a;--teal:#4fc3d0;--green:#7fc58f;--coral:#ff8a63;--sand:#c9ab68;--sea:#17455a;--land:#2c3d2f;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.08;margin:0 0 10px;font-weight:800;letter-spacing:-.02em;max-width:18ch}
+h2{font-size:22px;margin:44px 0 6px;font-weight:600}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.facts b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:24px;margin-top:26px;align-items:start}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.mapbox{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
+@media(max-width:820px){.mapbox{position:static}}
+svg{display:block;width:100%;height:auto}
+.zone{cursor:pointer;transition:opacity .2s}
+.zone:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.zone .z{fill:var(--teal);fill-opacity:.0;stroke:var(--teal);stroke-width:1.5;stroke-dasharray:4 3}
+.zone:hover .z{fill-opacity:.12}
+.zone.on .z{fill-opacity:.22;stroke-width:2.5;stroke-dasharray:none}
+.dim .zone:not(.on){opacity:.55}
+.zlabel{font-size:11px;font-weight:600;fill:var(--ink);pointer-events:none}
+.hint{font-size:13px;color:var(--mute);margin:8px 4px 2px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.bar .t{font-size:13px;color:var(--mute);align-self:center;margin-right:2px}
+button.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;border-radius:99px;cursor:pointer}
+button.chip:hover{border-color:var(--teal)}
+button.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+:root[data-theme="dark"] button.chip[aria-pressed="true"]{color:#06222b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.chip[aria-pressed="true"]{color:#06222b}}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.count{font-size:14px;color:var(--mute);margin:6px 0 10px}
+details{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:10px;margin-bottom:10px}
+details.eko{border-left-color:var(--green)}
+details[open]{border-color:var(--teal)}
+summary{cursor:pointer;padding:13px 16px;list-style:none;display:flex;gap:10px;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--teal);line-height:1}
+details[open] summary::after{content:"−"}
+.st{font-weight:600;font-size:17px}
+.sub{font-size:13.5px;color:var(--mute);font-weight:400;display:block}
+.body{padding:0 16px 16px;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+@media(max-width:640px){.body{grid-template-columns:1fr}}
+.body h4{margin:10px 0 4px;font-size:14px;color:var(--mute);font-weight:600}
+.body ul{margin:0;padding-left:18px;font-size:15px}
+.body li{margin-bottom:4px}
+.why{grid-column:1/-1;background:var(--bg);border-radius:8px;padding:10px 12px;font-size:15px;margin-top:8px}
+.why b{color:var(--green)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12px;border-radius:6px;padding:1px 8px;background:var(--bg);color:var(--mute)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;font-size:14px;margin-bottom:6px}
+:root[data-theme="dark"] .steps li::before{color:#2a0d03}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .steps li::before{color:#2a0d03}}
+.org{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.org div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px}
+.org b{display:block;margin-bottom:4px}
+.org ul{margin:0;padding-left:18px}
+footer{margin-top:40px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Awik-awik: aturan laut yang disepakati warga Teluk Jor</h1>
+<p class="lead">Dua desa, Jerowaru dan Pare Mas, menyepakati satu aturan kawasan agar nelayan, pembudidaya, dan petambak berbagi ruang tanpa saling merusak. Klik zona pada peta atau pilih filter untuk melihat aturan, sanksi, dan alasan aturan itu bekerja.</p>
+<ul class="facts">
+<li><b>28 November 2013</b> ditetapkan di Jerowaru</li>
+<li><b>8 kelompok aturan</b> ruang, alat tangkap, budidaya, dan konservasi</li>
+<li><b>LPATJ</b> lembaga pelaksana dan penegak</li>
+</ul>
+
+<div class="grid">
+<div class="mapbox" id="mapbox">
+<svg viewBox="0 0 400 520" role="img" aria-label="Skema Teluk Jor dengan empat zona yang bisa diklik">
+<rect width="400" height="520" fill="var(--sea)" rx="8"/>
+<path d="M0 0H125C158 60 142 120 162 172C178 214 170 252 150 292C132 328 108 340 60 346L0 352Z" fill="var(--land)"/>
+<path d="M400 0H298C284 70 300 122 270 190C254 230 264 272 286 302C312 336 352 346 400 352Z" fill="var(--land)"/>
+<ellipse cx="186" cy="420" rx="22" ry="12" fill="var(--land)"/>
+<text x="186" y="446" text-anchor="middle" font-size="10" fill="var(--ink)">Gili Nunse</text>
+<text x="205" y="26" text-anchor="middle" font-size="10" fill="var(--ink)">Lis</text>
+<g aria-hidden="true">
+<rect x="20" y="40" width="40" height="22" fill="var(--sand)" opacity=".9"/><rect x="66" y="40" width="30" height="22" fill="var(--sand)" opacity=".9"/>
+<rect x="330" y="60" width="44" height="24" fill="var(--sand)" opacity=".9"/><rect x="330" y="92" width="44" height="24" fill="var(--sand)" opacity=".9"/>
+<text x="42" y="80" font-size="9" fill="var(--ink)">tambak</text><text x="334" y="132" font-size="9" fill="var(--ink)">tambak</text>
+<g fill="none" stroke="var(--ink)" stroke-width="1.2"><rect x="178" y="88" width="7" height="7"/><rect x="236" y="130" width="7" height="7"/><rect x="188" y="236" width="7" height="7"/><rect x="236" y="262" width="7" height="7"/></g>
+<g fill="var(--teal)" stroke="var(--ink)" stroke-width=".8"><rect x="226" y="400" width="12" height="12"/><rect x="241" y="400" width="12" height="12"/><rect x="226" y="415" width="12" height="12"/><rect x="241" y="415" width="12" height="12"/><rect x="250" y="190" width="9" height="9"/><rect x="250" y="201" width="9" height="9"/></g>
+<text x="244" y="448" font-size="9" fill="var(--ink)">KJA</text>
+<text x="150" y="82" font-size="9" fill="var(--ink)">bagan</text>
+</g>
+
+<g class="zone" data-zone="pesisir" tabindex="0" role="button" aria-label="Zona pesisir dan mangrove">
+<path class="z" d="M125 0C158 60 142 120 162 172C178 214 170 252 150 292C132 328 108 340 60 346" fill="none" stroke="var(--green)" stroke-width="16" stroke-opacity=".55" stroke-dasharray="none" style="fill:none"/>
+<path class="z" d="M298 0C284 70 300 122 270 190C254 230 264 272 286 302C312 336 352 346 400 352" fill="none" stroke="var(--green)" stroke-width="16" stroke-opacity=".55" stroke-dasharray="none" style="fill:none"/>
+<text class="zlabel" x="8" y="200">Pesisir</text><text class="zlabel" x="8" y="213">+ mangrove</text>
+</g>
+<g class="zone" data-zone="dalam" tabindex="0" role="button" aria-label="Zona perairan dalam">
+<polygon class="z" points="172,40 276,40 280,150 258,200 272,280 320,336 90,336 138,290 160,240 168,160"/>
+<text class="zlabel" x="190" y="60">Perairan Dalam</text>
+</g>
+<g class="zone" data-zone="luar" tabindex="0" role="button" aria-label="Zona perairan luar">
+<polygon class="z" points="30,370 370,370 370,500 30,500"/>
+<text class="zlabel" x="40" y="490">Perairan Luar (hingga Selat Gili Kuri)</text>
+</g>
+<g class="zone" data-zone="alur" tabindex="0" role="button" aria-label="Jalur pelayaran">
+<path class="z" d="M212 44C214 120 200 200 206 270C212 330 214 380 210 470" fill="none" stroke="var(--coral)" stroke-width="14" stroke-opacity=".5" stroke-dasharray="none" style="fill:none"/>
+<text class="zlabel" x="218" y="330">Jalur pelayaran</text>
+</g>
+</svg>
+<p class="hint">Skema tidak berskala. Zona dalam: dari Lis sampai ujung luar Gili Nunse. Zona luar: dari Gili Nunse sampai batas Desa Maringkik.</p>
+</div>
+
+<div>
+<div class="bar" role="group" aria-label="Filter zona" id="fz"></div>
+<div class="bar" role="group" aria-label="Filter tujuan" id="fg"></div>
+<div class="count" id="count" aria-live="polite"></div>
+<div id="list"></div>
+</div>
+</div>
+
+<h2>Cara aturan ditegakkan: sidang adat, bukan main hakim sendiri</h2>
+<p class="lead">Sanksi hanya sah bila lewat sidang khusus. Ini yang membuat aturan dipercaya warga.</p>
+<ol class="steps">
+<li><b>Lapor.</b> Siapa pun yang tahu pelanggaran melapor ke pengurus LPATJ, disertai saksi dan bukti.</li>
+<li><b>Bentuk tim sidang.</b> Pemerintah desa, LPATJ, dan unsur terkait, minimal 3 orang. Ketua sidang ditetapkan lewat musyawarah Kepala Desa dan LPATJ.</li>
+<li><b>Periksa bukti.</b> Putusan bersalah butuh minimal 2 alat bukti, kecuali pelanggar mengakui secara jelas.</li>
+<li><b>Putuskan sanksi.</b> Sanksi baru berlaku setelah pelanggar diputus bersalah dalam sidang.</li>
+<li><b>Dana kembali ke laut.</b> Denda masuk ke LPATJ untuk pengelolaan Teluk Jor dan operasional lembaga.</li>
+</ol>
+
+<h2>Siapa yang menjaga</h2>
+<div class="org">
+<div><b>Dewan Pembina</b><ul><li>Dinas Kelautan dan Perikanan Lotim</li><li>Camat Jerowaru</li><li>Kapolsek Jerowaru</li><li>Danramil Keruak dan Jerowaru</li></ul></div>
+<div><b>Dewan Penasihat</b><ul><li>Kepala Desa dan Ketua BPD Jerowaru dan Pare Mas</li><li>Polisi masyarakat dan Babinsa dua desa</li></ul></div>
+<div><b>Pengurus LPATJ</b><ul><li>Anggota: nelayan, tokoh agama, tokoh masyarakat, pengusaha perikanan</li><li>Dibantu masyarakat nelayan dan desa</li></ul></div>
+<div><b>Empat divisi</b><ul><li>Pemanfaatan berkelanjutan</li><li>Rehabilitasi dan konservasi ekosistem</li><li>Penegakan awik-awik</li><li>Hubungan masyarakat</li></ul></div>
+</div>
+<footer>Sumber: Awik-awik Kawasan Teluk Jor, Kecamatan Jerowaru, Kabupaten Lombok Timur, tentang Pengelolaan Sumberdaya Ikan (28 November 2013). Ringkasan ini menyederhanakan bunyi pasal; rujuk dokumen asli untuk teks resmi.</footer>
+</div>
+
+<script>
+var ZONES={all:"Semua zona",pesisir:"Pesisir dan mangrove",dalam:"Perairan dalam",luar:"Perairan luar",alur:"Jalur pelayaran"};
+var GOALS={all:"Semua tujuan",ruang:"Redam konflik ruang",eko:"Jaga ekosistem"};
+var D=[
+{t:"Bagan tancap berbagi ruang",s:"Pasal 2",z:["dalam","luar","alur"],g:["ruang"],
+ a:["Didirikan minimal 25 m dari dangkalan atau ambit","Dilarang di jalur pelayaran","Jarak antar bagan minimal 150 m","Bagan roboh dan 6 bulan tak dipakai boleh dipakai orang lain","Lampu maksimal setara 3 petromak"],
+ k:["Melanggar aturan ruang: bagan dibongkar atau dipindah","Lampu berlebih: penyitaan lampu dan denda maksimal Rp100.000"],
+ w:"Jarak dan batas lampu mencegah rebutan titik tangkap dan menjaga jalur perahu tetap terbuka. Bagan mangkrak tidak mengunci ruang."},
+{t:"Jaring dan kerakat tidak saling mengganggu",s:"Pasal 3 dan 4",z:["pesisir","dalam","luar","alur"],g:["ruang","eko"],
+ a:["Kerakat mini (purse seine mini) dilarang di kawasan","Kerakat oros dilarang di lokasi penanaman mangrove dan tak boleh mengganggu jaring yang lebih dulu dilepas","Kerakat teri minimal 50 m dari bagan","Jaring tidak boleh di jalur pelayaran","Jaring dasar dilarang di terumbu karang","Jaring permukaan malam hari wajib dua lampu sumbu di tiap ujung"],
+ k:["Kerakat mini: denda minimal Rp5.000.000 dan seluruh hasil tangkap disita","Mengganggu jaring orang lain: ganti rugi seharga jaring","Kerakat teri terlalu dekat bagan: diminta keluar dari lokasi","Jaring yang merusak karena pelanggaran jalur atau tanpa penjaga: tak bisa menuntut ganti rugi"],
+ w:"Aturan “siapa lebih dulu” dan jarak minimal menggantikan adu klaim di laut, sambil melindungi karang dan mangrove dari alat yang menyapu."},
+{t:"Larangan cara tangkap yang merusak",s:"Pasal 5",z:["dalam","luar"],g:["eko"],
+ a:["Dilarang bahan peledak, kimia, dan biologis","Gareng tidak boleh lebih dari mata 3; dilarang memakai linggis","Dilarang kompresor (kecuali memperbaiki jaring tersangkut dan penelitian berizin)","Dilarang menangkap kima raksasa, penyu, lumba-lumba, kerang mata tujuh dan biota dilindungi","Dilarang menambang batu pantai, karang, dan pasir laut (kecuali pemberat jaring dan cendik bale)"],
+ k:["Peledak: denda minimal Rp25 juta, pelanggaran berikutnya kelipatan, ikan, perahu, dan alat disita","Racun: denda maksimal Rp10.000.000, kedua kali kelipatan, alat dan perahu disita","Gareng lebih dari mata 3: peringatan dan alat disita; kedua kali ditambah Rp500.000","Biota dilindungi: Rp1.000.000 dan biota dikembalikan ke lokasi awal","Ambil batu, karang, pasir: dikembalikan; kedua kali tambah Rp500.000 per sampan"],
+ w:"Sanksi terberat jatuh pada cara yang membunuh terumbu dan habitat. Sanksi pemulihan (mengembalikan karang dan biota) memastikan kerusakan tidak sekadar dibayar uang."},
+{t:"Keramba jaring apung (KJA) berbagi perairan",s:"Pasal 6",z:["dalam","luar","alur"],g:["ruang"],
+ a:["KJA tidak boleh menutup jalur pelayaran, lintas nelayan, atau akses keluar masuk permukiman","Investor luar yang bermitra dengan warga: 1 unit (4 lokal, tiap lokal 3 x 3 m) di perairan dalam","Warga lokal di perairan luar: maksimal 30 lokal (3 x 3 m)","Investor hanya boleh beroperasi setelah terdaftar di instansi terkait dengan rekomendasi LPATJ"],
+ k:["Pelanggaran ditindak sesuai keputusan LPATJ"],
+ w:"Kuota dan rekomendasi LPATJ menjaga akses warga lokal terhadap ruang laut ketika investor masuk, dan menjaga alur perahu."},
+{t:"Tambak dan mangrove: batas di garis pantai",s:"Pasal 7 dan 8",z:["pesisir"],g:["eko","ruang"],
+ a:["Tambak di lahan pribadi wajib minta rekomendasi LPATJ sebelum mengurus izin","Tambak dalam 100 m dari garis pantai wajib menanam mangrove di sepanjang pantainya","Dilarang menebang atau merusak mangrove di seluruh pesisir","Dilarang membangun tambak di sepadan pantai yang masih menjadi lahan umum","Mangrove hanya untuk penelitian, wisata, dan usaha yang tidak merusak"],
+ k:["Tebang atau rusak mangrove: Rp1.000.000 per pohon","Tambak di sepadan pantai: hentikan konversi lahan, rehabilitasi, dan denda seperti tebang mangrove"],
+ w:"Pantai umum tetap terbuka untuk semua, sementara sabuk mangrove melindungi pesisir dan menjadi pembibitan ikan dan udang."},
+{t:"Limbah dan sampah pesisir",s:"Pasal 9",z:["pesisir","dalam"],g:["eko"],
+ a:["Persiapan dan pencucian tambak tidak boleh memakai pestisida","Dilarang membuang cangkang kerang, siput, dan keong ke perairan","Pengguna pakan kerang wajib menghancurkan cangkang atau membuangnya di tempat yang tidak mengganggu","Dilarang membuang sampah di pesisir"],
+ k:["Pencemaran tambak: aktivitas tambak dihentikan dan ganti rugi sebanyak hasil budidaya KJA yang mati","Buang limbah atau sampah: wajib memungut kembali dan membersihkan radius 100 m"],
+ w:"Pencemaran dari satu tambak langsung merugikan KJA di dekatnya, sehingga aturan ini melindungi mata pencaharian sekaligus kualitas air."},
+{t:"Pencurian di keramba dan tambak",s:"Pasal 10",z:["pesisir","dalam"],g:["ruang"],
+ a:["Dilarang mencuri di areal budidaya lobster (KJA) atau tambak"],
+ k:["Hasil curian disita dan dikembalikan ke pemilik","Pencurian pertama: denda 2 kali harga lobster; berikutnya kelipatan denda pertama","Sanksi sosial: diarak keliling kampung bersama hasil curiannya","Berulang terus: diserahkan ke pihak berwajib"],
+ w:"Rasa aman di keramba membuat warga berani berinvestasi dalam budidaya, bukan menangkap lebih banyak dari alam."},
+{t:"Keselamatan pelayaran malam",s:"Pasal 11",z:["alur","dalam","luar"],g:["ruang"],
+ a:["Setiap sampan atau perahu yang berjalan dan beroperasi malam hari wajib menyalakan lampu"],
+ k:["Tertabrak karena tanpa lampu: tidak boleh minta ganti rugi","Penabrak wajib mengganti kerugian korban","Besaran ganti rugi dimusyawarahkan kedua pihak, difasilitasi LPATJ"],
+ w:"Tabrakan diselesaikan lewat mediasi, bukan permusuhan antarnelayan."}
+];
+var st={z:"all",g:"all"};
+function chips(id,obj,key){var h="";for(var k in obj){h+='<button class="chip" data-k="'+key+'" data-v="'+k+'" aria-pressed="'+(st[key]===k)+'">'+obj[k]+'</button>'}document.getElementById(id).innerHTML=(key==="z"?'<span class="t">Zona</span>':'<span class="t">Tujuan</span>')+h}
+function li(a){return a.map(function(x){return"<li>"+x+"</li>"}).join("")}
+function render(){
+ chips("fz",ZONES,"z");chips("fg",GOALS,"g");
+ var r=D.filter(function(d){return(st.z==="all"||d.z.indexOf(st.z)>-1)&&(st.g==="all"||d.g.indexOf(st.g)>-1)});
+ document.getElementById("count").textContent="Menampilkan "+r.length+" dari "+D.length+" kelompok aturan"+(st.z!=="all"?" untuk "+ZONES[st.z].toLowerCase():"");
+ document.getElementById("list").innerHTML=r.map(function(d,i){
+  var eko=d.g.indexOf("eko")>-1&&d.g.indexOf("ruang")<0;
+  return'<details class="'+(eko?"eko":"")+'"'+(r.length===1?" open":"")+'><summary><span><span class="st">'+d.t+'</span><span class="sub">'+d.s+'</span><span class="tags">'+d.g.map(function(g){return'<span class="tag">'+GOALS[g]+'</span>'}).join("")+'</span></span></summary><div class="body"><div><h4>Aturan</h4><ul>'+li(d.a)+'</ul></div><div><h4>Sanksi</h4><ul>'+li(d.k)+'</ul></div><div class="why"><b>Mengapa efektif:</b> '+d.w+'</div></div></details>'}).join("");
+ var mb=document.getElementById("mapbox");mb.classList.toggle("dim",st.z!=="all");
+ document.querySelectorAll(".zone").forEach(function(e){e.classList.toggle("on",e.dataset.zone===st.z)});
+}
+document.addEventListener("click",function(e){
+ var c=e.target.closest(".chip");if(c){st[c.dataset.k]=c.dataset.v;render();return}
+ var z=e.target.closest(".zone");if(z){st.z=st.z===z.dataset.zone?"all":z.dataset.zone;render()}
+});
+document.addEventListener("keydown",function(e){
+ if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("zone")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}
+});
+render();
+</script>
+</body>
+</html>
